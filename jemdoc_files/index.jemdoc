@@ -98,7 +98,7 @@ Students should be comfortable with introductory calculus, linear algebra, and p
     <tr><td>11/23/2026</td><td><b>Approximation algorithms</b><ul><li>Convex relaxation</li><li>Applications to non-convex machine learning problems</li></ul></td><td><a href="Lecture10.pdf" target="blank">Lecture 10</a></td><td></td></tr>
     <tr><td>11/30/2026</td><td><b>Entropy and mutual information</b><ul><li>Measuring uncertainty with entropy</li><li>Measuring feature relevance with mutual information</li></ul></td><td><a href="Lecture11.pdf" target="blank">Lecture 11</a><br><a href="Lecture11%5Fwith%5Fnotes.pdf" target="blank">Lecture 11 With Notes</a></td><td></td></tr>
     <tr><td>12/7/2026</td><td><b>Comparing distributions</b><ul><li>KL divergence, Wasserstein distance, and kernel-based distances</li><li>Quantifying discrepancies between probability distributions</li></ul></td><td></td><td><a href="Assignment5.pdf" target="blank">HW5</a><br>Due 12/7</td></tr>
-    <tr><td>12/14/2026</td><td><b>Cross-entropy</b><ul><li>Cross-entropy between probability distributions</li><li>Loss functions for classification tasks</li></ul></td><td></td><td></td></tr>
+    <tr><td>12/14/2026</td><td><b>Cross-entropy</b><ul><li>Cross-entropy between probability distributions</li><li>Loss functions for classification tasks</li></ul></td><td><a href="AIE6001%5FFinal%5FReview%5FHandout.pdf" target="blank">Final Review Handout</a><br><a href="AIE6001%5FFinal%5FReview%5FHandout%5Fwith%5Fnotes.pdf" target="blank">Final Review Handout with Notes</a><br><a href="AIE6001%5FPractice%5FExam%5FQuestions.pdf" target="blank">Practice Exam Questions</a></td><td></td></tr>
     <tr><td>12/21/2026</td><td><b>Final Exam</b></td><td></td><td></td></tr>
 </table>
 }}
